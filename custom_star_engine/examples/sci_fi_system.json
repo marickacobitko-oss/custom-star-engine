@@ -1,0 +1,32 @@
+{
+  "system_name": "Solarius System",
+  "theme": "sci-fi",
+  "star": {
+    "name": "Solarius-V",
+    "mass_solar": 1.15,
+    "radius_visual": 0.18,
+    "color": "#FDB813"
+  },
+  "bodies": [
+    {
+      "name": "Cinder",
+      "kind": "rocky_planet",
+      "mass_earth": 1.4,
+      "semi_major_axis_au": 0.72,
+      "eccentricity": 0.08,
+      "inclination_deg": 2.5,
+      "phase_rad": 0.4,
+      "color": "#D95D39"
+    },
+    {
+      "name": "Thalassa",
+      "kind": "ocean_world",
+      "mass_earth": 2.3,
+      "semi_major_axis_au": 1.45,
+      "eccentricity": 0.03,
+      "inclination_deg": 6.0,
+      "phase_rad": 1.9,
+      "color": "#3A86FF"
+    }
+  ]
+}
